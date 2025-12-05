@@ -1,7 +1,7 @@
 # Sorting
-| Algorithm | Best Time | Average Time | Worst Time | Best Space | Average Space | Worst Space |
-| :--- | :------: | :------: | :------: | :------: | :------: | ----: |
-| Bubble Sort | n | n | n | 1 | 1 | 1 |
+| Algorithm | Best Time | Average Time | Worst Time | Best Space | Average Space | Worst Space | Note |
+| :- | :-: | :-: | :-: | :-: | :-: | :-: | :- |
+| Bubble Sort | n | n<sup>2</sup> | n<sup>2</sup> | 1 | 1 | 1 | <ul><li>Bubble sort compares adjacent values only, anything else and it won't remain bubble sorting.</li><li>Used only for educational purposes</li></ul> |
 | Comb Sort | n | n | n | 1 | 1 | 1 |
 | Selection Sort | n | n | n | 1 | 1 | 1 |
 | Insertion Sort | n | n | n | 1 | 1 | 1 |
