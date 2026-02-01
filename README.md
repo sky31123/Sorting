@@ -1,2 +1,0 @@
-# Sorting
-All Sorting algos
